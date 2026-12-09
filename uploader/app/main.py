@@ -62,13 +62,28 @@ app = FastAPI(
 app.router.route_class = LimitedMultipartRoute
 
 
+def _convert_octet_stream(node: dict[str, Any]) -> bool:
+    target = node.get("items") if node.get("type") == "array" else node
+    if isinstance(target, dict) and target.get("contentMediaType") == "application/octet-stream":
+        target.pop("contentMediaType", None)
+        target["format"] = "binary"
+        return True
+    return False
+
+
 def _restore_binary_format(schema: dict[str, Any]) -> None:
     for component in schema.get("components", {}).get("schemas", {}).values():
         for prop in component.get("properties", {}).values():
-            target = prop.get("items") if prop.get("type") == "array" else prop
-            if isinstance(target, dict) and target.get("contentMediaType") == "application/octet-stream":
-                target.pop("contentMediaType", None)
-                target["format"] = "binary"
+            if not isinstance(prop, dict):
+                continue
+            if _convert_octet_stream(prop):
+                continue
+            any_of = prop.get("anyOf")
+            if isinstance(any_of, list):
+                non_null = [item for item in any_of if isinstance(item, dict) and item.get("type") != "null"]
+                if len(non_null) == 1 and _convert_octet_stream(non_null[0]):
+                    prop.pop("anyOf", None)
+                    prop.update(non_null[0])
 
 
 def _prioritize_upload_route(schema: dict[str, Any]) -> None:
