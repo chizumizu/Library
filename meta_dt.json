@@ -526,5 +526,12 @@
     "description": "string",
     "author": "string",
     "tag": "book"
+  },
+  "rca-of-issue": {
+    "slug": "rca-of-issue",
+    "title": "Rca of issue",
+    "description": "",
+    "author": "string",
+    "tag": "book"
   }
 }
