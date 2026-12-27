@@ -540,5 +540,12 @@
     "description": "A philosophical and practical look at time management that challenges productivity obsession and embraces human finitude across an average lifespan of roughly four thousand weeks.",
     "author": "Oliver Burkeman",
     "tag": "book"
+  },
+  "eloquent-javascript-3rd-edition": {
+    "slug": "eloquent-javascript-3rd-edition",
+    "title": "Eloquent JavaScript (3rd Edition)",
+    "description": "A comprehensive guide to JavaScript and programming fundamentals, covering language basics, functions, data structures, asynchronous programming, and browser and Node.js projects.",
+    "author": "Marijn Haverbeke",
+    "tag": "book"
   }
 }
