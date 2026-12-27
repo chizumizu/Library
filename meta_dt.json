@@ -568,5 +568,12 @@
     "description": "Advanced patterns for building production-ready RESTful JSON APIs in Go, covering structured responses, input validation, PostgreSQL connection pooling, and SQL migrations.",
     "author": "Alex Edwards",
     "tag": "book"
+  },
+  "made-to-stick": {
+    "slug": "made-to-stick",
+    "title": "Made to Stick",
+    "description": "Explores why some ideas thrive while others die, introducing the six SUCCESs principles—Simple, Unexpected, Concrete, Credible, Emotional, and Stories—for making ideas memorable.",
+    "author": "Chip Heath",
+    "tag": "book"
   }
 }
