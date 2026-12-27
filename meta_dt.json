@@ -533,5 +533,12 @@
     "description": "",
     "author": "string",
     "tag": "book"
+  },
+  "four-thousand-weeks-time-management-for-mortals": {
+    "slug": "four-thousand-weeks-time-management-for-mortals",
+    "title": "Four Thousand Weeks: Time Management for Mortals",
+    "description": "A philosophical and practical look at time management that challenges productivity obsession and embraces human finitude across an average lifespan of roughly four thousand weeks.",
+    "author": "Oliver Burkeman",
+    "tag": "book"
   }
 }
