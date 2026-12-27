@@ -589,5 +589,12 @@
     "description": "A collection of spiritual reminders and sayings from Prophet Muhammad (peace be upon him) and classical Islamic scholars such as Ibn Taymiyyah, Ibn al-Qayyim, and Ibn al-Jawzi to bring comfort and hope to the heart.",
     "author": "B. B. Abdulla",
     "tag": "book"
+  },
+  "unlimited-memory": {
+    "slug": "unlimited-memory",
+    "title": "Unlimited Memory",
+    "description": "Practical memory and learning strategies from memory grandmaster Kevin Horsley on improving concentration, creating mental connections, and retaining information faster.",
+    "author": "Kevin Horsley",
+    "tag": "book"
   }
 }
