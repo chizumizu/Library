@@ -561,5 +561,12 @@
     "description": "A hands-on guide to building fast, secure, and maintainable web applications in Go by walking through a complete project from workspace setup and routing to sessions, authentication, and testing.",
     "author": "Alex Edwards",
     "tag": "book"
+  },
+  "let-s-go-further": {
+    "slug": "let-s-go-further",
+    "title": "Let's Go Further",
+    "description": "Advanced patterns for building production-ready RESTful JSON APIs in Go, covering structured responses, input validation, PostgreSQL connection pooling, and SQL migrations.",
+    "author": "Alex Edwards",
+    "tag": "book"
   }
 }
