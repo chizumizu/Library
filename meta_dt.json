@@ -554,5 +554,12 @@
     "description": "A fast-paced, no-fluff introduction to modern JavaScript (ES2021) with quizzes and exercises, focused on core language features without frameworks or third-party libraries.",
     "author": "Dr. Axel Rauschmayer",
     "tag": "book"
+  },
+  "let-s-go": {
+    "slug": "let-s-go",
+    "title": "Let's Go",
+    "description": "A hands-on guide to building fast, secure, and maintainable web applications in Go by walking through a complete project from workspace setup and routing to sessions, authentication, and testing.",
+    "author": "Alex Edwards",
+    "tag": "book"
   }
 }
