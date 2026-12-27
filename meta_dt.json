@@ -547,5 +547,12 @@
     "description": "A comprehensive guide to JavaScript and programming fundamentals, covering language basics, functions, data structures, asynchronous programming, and browser and Node.js projects.",
     "author": "Marijn Haverbeke",
     "tag": "book"
+  },
+  "javascript-for-impatient-programmers-es2021-edition": {
+    "slug": "javascript-for-impatient-programmers-es2021-edition",
+    "title": "JavaScript for Impatient Programmers (ES2021 Edition)",
+    "description": "A fast-paced, no-fluff introduction to modern JavaScript (ES2021) with quizzes and exercises, focused on core language features without frameworks or third-party libraries.",
+    "author": "Dr. Axel Rauschmayer",
+    "tag": "book"
   }
 }
