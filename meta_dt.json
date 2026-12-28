@@ -596,5 +596,12 @@
     "description": "Practical memory and learning strategies from memory grandmaster Kevin Horsley on improving concentration, creating mental connections, and retaining information faster.",
     "author": "Kevin Horsley",
     "tag": "book"
+  },
+  "grokking-algorithm": {
+    "slug": "grokking-algorithm",
+    "title": "Grokking Algorithm",
+    "description": "An illustrated guide for programmers and other curious people",
+    "author": "Aditya Y. Bhargava",
+    "tag": "book"
   }
 }
